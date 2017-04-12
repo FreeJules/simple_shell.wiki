@@ -21,6 +21,8 @@ int count_words(char *str, char delim)
 	}
 	return (count);
 }
+```
+---
 /**
  * _wrdlen - returns the lenght of a word
  * @s: pointer to s
@@ -35,6 +37,9 @@ int _wrdlen(char *s, char delim)
 		count++;
 	return (count);
 }
+```
+---
+```C
 /**
  * strtow - splits a string into words
  * @str: string to break
@@ -82,4 +87,3 @@ char **strtow(char *str, char delim)
 	words[j] = NULL;
 	return (words);
 }
-```
