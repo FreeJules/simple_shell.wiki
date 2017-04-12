@@ -1,0 +1,1 @@
+This page explains _strtok function
