@@ -1,7 +1,8 @@
-This page explains the array_list function that our shell uses.
-
+This page explains the `array_list.c` program that our shell uses.
+#### `#include "shell.h"`
+Functions in this program are declared in our project specific header.
+#### `int arr_size(char **arr)`
 ```C
-#include "shell.h"
 /**
  * arr_size - finds size of array
  * @arr: array of pointers to strings
@@ -20,9 +21,11 @@ int arr_size(char **arr)
 	return (i);
 }
 ```
----
-```C
+This function takes a pointer to an array of pointers as an argument and returns the size of the array of pointers. 
 
+---
+#### `list_t *array_to_list(char **array)`
+```C
 /**
  * array_to_list - builds a linked list of array of pointers
  * @array: array of pointers to strings
@@ -47,3 +50,4 @@ list_t *array_to_list(char **array)
 	return (head);
 }
 ```
+This function takes a pointer to an array of pointers as an argument. It returns a pointer to the head of a linked list.
