@@ -23,6 +23,7 @@ int count_words(char *str, char delim)
 }
 ```
 ---
+```C
 /**
  * _wrdlen - returns the lenght of a word
  * @s: pointer to s
@@ -51,16 +52,21 @@ char **strtow(char *str, char delim)
 	int i, j, k, h, c, len;
 	char **words;
 
+/*if string is NULL return NULL */
 	if (str == NULL || str[0] == '\0')
 		return (NULL);
+/*runs count_words function to return number of words in string */
 	c = count_words(str, delim);
+/*if count is 0, return NULL*/
 	if (c == 0)
 		return (NULL);
+	/*allocate memory for pointers */
+	/*use c + 1 to account for NULL pointer at end of array */
 	words = malloc(sizeof(char *) * (c + 1));
 	if (words == NULL)
 		return (NULL);
-	i = 0;
-	j = 0;
+	i = 0; /* counts through entire string */
+	j = 0; /* counts through each word in string */
 	while (str[i] != '\0')
 	{
 		while (str[i] == delim && str[i] != '\0')
@@ -70,6 +76,8 @@ char **strtow(char *str, char delim)
 			words[j] = NULL;
 			return (words);
 		}
+		/* allocate memory for words in string */
+		/* str + i is a pointer to null character */
 		words[j] = malloc(sizeof(char) * _wrdlen(str + i, delim) + 1);
 		if (words[j] == NULL)
 		{
@@ -87,3 +95,4 @@ char **strtow(char *str, char delim)
 	words[j] = NULL;
 	return (words);
 }
+```
