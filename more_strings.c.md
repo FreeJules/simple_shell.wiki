@@ -1,4 +1,4 @@
-This page explains the strtok function that our shell uses.
+This page explains the more_strings function that our shell uses.
 
 ```C
 
