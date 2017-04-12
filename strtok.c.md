@@ -1,4 +1,5 @@
-this page explains a function
+This page explains the strtok function that our shell uses.
+
 ```C
 #include "shell.h"
 /**
